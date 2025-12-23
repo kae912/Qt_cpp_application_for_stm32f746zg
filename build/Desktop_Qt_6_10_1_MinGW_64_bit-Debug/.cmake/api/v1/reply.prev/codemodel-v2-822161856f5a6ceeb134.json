@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1b42c359ee4d55534c61.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "USART_Transmitter_Qt",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "USART_Transmitter_Qt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-USART_Transmitter_Qt-Debug-e8c45249a0a3ff5e3399.json",
+					"name" : "USART_Transmitter_Qt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "USART_Transmitter_Qt_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-USART_Transmitter_Qt_autogen-Debug-16daaf3589ac7e31032c.json",
+					"name" : "USART_Transmitter_Qt_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "USART_Transmitter_Qt_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-USART_Transmitter_Qt_autogen_timestamp_deps-Debug-0dd97b3d26f18e89d248.json",
+					"name" : "USART_Transmitter_Qt_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Application/QT_project/USART_Transmitter_Qt/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "D:/Application/QT_project/USART_Transmitter_Qt"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
